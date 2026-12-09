@@ -1,0 +1,8 @@
+SAMPLE CHANNEL INCLUDED
+
+Channel: Global Youth Communities (en)
+Channel ID: 5d53b37cc90e50128a40e293d9fadb27
+Resources: 37
+
+This is a small public Kolibri channel included so the platform is not empty.
+Replace or add channels from the Content Manager whenever needed.

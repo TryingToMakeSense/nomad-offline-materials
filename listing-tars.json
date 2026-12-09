@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "amir20_dozzle_v10.0.tar",
+      "size": 17977344,
+      "sha256": "4f70202f00a1324aa31c00c30ec302789e31458b062cc9b12ebd8ac3089245bc"
+    },
+    {
+      "path": "dullage_flatnotes_v5.5.4.tar",
+      "size": 89673728,
+      "sha256": "5c2667e5945d3afce071409258eb6d3ec85b833eaba69a2fbc423a8e813cfe6d"
+    },
+    {
+      "path": "excalidraw_excalidraw_sha-4bfc5bb.tar",
+      "size": 12984320,
+      "sha256": "ddda85cf3a4750b782740a4f84dca813b05254acadbdce3f5a9e4f598f2fc6e9"
+    },
+    {
+      "path": "filebrowser_filebrowser_v2.tar",
+      "size": 16863744,
+      "sha256": "b4ab30fa4139a3e4ec85311e0b53448762ffb1fa10e3669d0f6a2c938a978110"
+    },
+    {
+      "path": "ghcr.io_axistem-dev_meshcore-web_v1.45.0.tar",
+      "size": 38330368,
+      "sha256": "f1bb2ee1155fe61bdfb403b4212faae3cea859022e39a1e20eaa56c7e6fbdc06"
+    },
+    {
+      "path": "ghcr.io_corentinth_it-tools_2024.10.22-7ca5933.tar",
+      "size": 22595584,
+      "sha256": "e49dd392fa38c95e030376437369934b0bf3eebd02c726033d41df249171e50b"
+    },
+    {
+      "path": "ghcr.io_crosstalk-solutions_project-nomad-disk-collector_latest.tar",
+      "size": 7033856,
+      "sha256": "919474a46d395034bf163fce2a63e9c518330a6d119ec9bbdce3b3854fe2bd50"
+    },
+    {
+      "path": "ghcr.io_crosstalk-solutions_project-nomad-translate_0.1.2.tar",
+      "size": 60970496,
+      "sha256": "b714de2f84730525898173b140a9750caa3078cf4abaa07170b068ef10866c87"
+    },
+    {
+      "path": "ghcr.io_crosstalk-solutions_project-nomad_latest.tar",
+      "size": 567962112,
+      "sha256": "273b8a13284ac2e32fd5ce306e35e6c833878a20287ec36890df486125ebb289"
+    },
+    {
+      "path": "ghcr.io_gchq_cyberchef_10.24.0.tar",
+      "size": 113783808,
+      "sha256": "f2e114d16c5e2a839f6b2d7b02e20be81decc8818576d7b39b8030bd53284722"
+    },
+    {
+      "path": "ghcr.io_kiwix_kiwix-serve_3.8.1.tar",
+      "size": 26189312,
+      "sha256": "c67506ab2db76a92d66f352c66fbd501628b5447436cfb62e6f6de92ae2edf00"
+    },
+    {
+      "path": "ghcr.io_meshtastic_web_2.7.1.tar",
+      "size": 10982400,
+      "sha256": "ae116f67acc022e646bc1a433d2b7eac10a32e944cee820074b8c00712f07009"
+    },
+    {
+      "path": "ghcr.io_stirling-tools_s-pdf_2.13.1.tar",
+      "size": 1106652672,
+      "sha256": "8234fca71d50c51dd041e59c592b258592f30aa0718d53f0ea5b33122683e414"
+    },
+    {
+      "path": "ghcr.io_sysadminsmedia_homebox_0.26.2.tar",
+      "size": 51874816,
+      "sha256": "931f843888e64a18be3f71071d4a42af697852822649ad18d98c93211e965f70"
+    },
+    {
+      "path": "jellyfin_jellyfin_10.11.11.tar",
+      "size": 689758720,
+      "sha256": "f7cf7a2c6f1913202b035ac92bb7afdb086a6bac5ad7bec744bda19d5ca49256"
+    },
+    {
+      "path": "learningequality_kolibri_0.19.4.tar",
+      "size": 171479040,
+      "sha256": "befb25bcceb01d7dedc6df176c2976b659119fe865fe04f059210e4cab85d385"
+    },
+    {
+      "path": "linuxserver_calibre-web_0.6.26-ls386.tar",
+      "size": 269966336,
+      "sha256": "0c9807e1b32dce17a1366203cce1cbe5ccb4583fe83670699fb20111ee952929"
+    },
+    {
+      "path": "mysql_8.0.tar",
+      "size": 249083904,
+      "sha256": "e1bbe87aac69474ce2ede7722d9bd4a1ed233fb7f5acd58579220f40baddeae8"
+    },
+    {
+      "path": "qdrant_qdrant_v1.16.tar",
+      "size": 76514304,
+      "sha256": "be32d88b8762ce38167869acd95eadb0bbff301933fdf46f1da2fedb4cf8445b"
+    },
+    {
+      "path": "redis_7-alpine.tar",
+      "size": 16938496,
+      "sha256": "ea6f93d38a3776c7deb5c66c7d3eda021d5a93947ac16e660dd0e6c5daf3a6a1"
+    },
+    {
+      "path": "vaultwarden_server_1.36.0.tar",
+      "size": 80634368,
+      "sha256": "f86f852f4d5f5936013e38b954b199cf4daad9a29b53888af4a53a78623efadf"
+    }
+  ]
+}

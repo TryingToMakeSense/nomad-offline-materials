@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "collections/collections.json",
+      "size": 1118,
+      "sha256": "9e7a23a96a2d91af4e4d0131b23fd769fe2c40b1b7dc50ebfae7e398aad71769"
+    },
+    {
+      "path": "collections/sample-materials/README.txt",
+      "size": 163,
+      "sha256": "0cce0010912ca927cf21a85a857c11f33dc248401e1f1f4886689ea37d392265"
+    },
+    {
+      "path": "collections/sample-materials/book.epub",
+      "size": 1611,
+      "sha256": "39e733e6682fff20bf5327e6f2732d7218f21c006fbd90eced601c62396486ed"
+    },
+    {
+      "path": "collections/sample-materials/clip.mp4",
+      "size": 128126,
+      "sha256": "d95927de8d93f5f126e6c06f274283b75878916f1f025d86bd6efe0b6c3cd5b4"
+    },
+    {
+      "path": "collections/sample-materials/guide.pdf",
+      "size": 659,
+      "sha256": "137c541db2dddb9f1410152bbd45e71eceffdf0f1f3261fc001ab2c57e743869"
+    },
+    {
+      "path": "collections/sample-materials/pixel.png",
+      "size": 68,
+      "sha256": "0d990189f5f442fd3a59ab47dc49bb8e224b2fe7eaf7ee66773a36e8d2b1cea3"
+    }
+  ]
+}

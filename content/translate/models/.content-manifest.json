@@ -1,0 +1,127 @@
+{
+  "capability": "translate",
+  "files": [
+    {
+      "path": "deen/config.yml",
+      "sha256": "5549bfff64a96fa28e964e48c8f0a75333afb6813f2307ab49e8b6ae634e6fd9",
+      "size": 376
+    },
+    {
+      "path": "deen/lex.deen.bin",
+      "sha256": "113b98460468360cca68c042e1cddf49c4e1931cbb975ed04349c9a3bd607010",
+      "size": 4945796
+    },
+    {
+      "path": "deen/model.deen.bin",
+      "sha256": "3e6f7c2c2425d10824797270b382bee718ff34af2cab9308841c82ca46dc6f20",
+      "size": 31561787
+    },
+    {
+      "path": "deen/vocab.deen.spm",
+      "sha256": "69f730becafa48e3bb2c244eab66456877c08959a02f2bd5519b5a3088b62f9c",
+      "size": 810073
+    },
+    {
+      "path": "ende/config.yml",
+      "sha256": "07bf3da7c908b0ffacd58d2706510965c1c2bf1ccd4c2e19b6b391367dbd11c0",
+      "size": 376
+    },
+    {
+      "path": "ende/lex.ende.bin",
+      "sha256": "7ed39f1cffbd68a27ddf05bbfe068de2060f1d7e69f1a20e27ae923551dd7393",
+      "size": 4347672
+    },
+    {
+      "path": "ende/model.ende.bin",
+      "sha256": "8df29d9494d19f47fd5d97c6a73474c6f657e9f81c1a607c431d02befdf3810f",
+      "size": 31561787
+    },
+    {
+      "path": "ende/vocab.ende.spm",
+      "sha256": "69f730becafa48e3bb2c244eab66456877c08959a02f2bd5519b5a3088b62f9c",
+      "size": 810073
+    },
+    {
+      "path": "enes/config.yml",
+      "sha256": "aa4dde5f74b8561b2cbaef851603cc55cf53f93bf80984ca9e1f38253fb3b72b",
+      "size": 376
+    },
+    {
+      "path": "enes/lex.enes.bin",
+      "sha256": "7d51237c0a07027dcd61643cfbbb0f8c48597d19907ef53d2cae9d6bec2cf25c",
+      "size": 4198436
+    },
+    {
+      "path": "enes/model.enes.bin",
+      "sha256": "3b1c399511c01c84c36fae5c0524df44096288efdc8236e182b5c97d7ad2244c",
+      "size": 31561787
+    },
+    {
+      "path": "enes/vocab.enes.spm",
+      "sha256": "5ae254fa9b15aa182e70fd2a6186b1333c63a29a48043a9224c6aa4fcac058ad",
+      "size": 816054
+    },
+    {
+      "path": "enfr/config.yml",
+      "sha256": "a7078e9514d28425f8dcbe129ff3e60842d04cae082163a6d313ead32c463a67",
+      "size": 376
+    },
+    {
+      "path": "enfr/lex.enfr.bin",
+      "sha256": "2585ed98d3af0bc949865aedeb390493d591f56870814376e73e4144c41ed059",
+      "size": 4372936
+    },
+    {
+      "path": "enfr/model.enfr.bin",
+      "sha256": "6322e296d4fecfe395a8d5723da4ec37ecbe6d7613bb1dfcf4b28e2a47498b68",
+      "size": 31561787
+    },
+    {
+      "path": "enfr/vocab.enfr.spm",
+      "sha256": "783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a",
+      "size": 814404
+    },
+    {
+      "path": "esen/config.yml",
+      "sha256": "09663752814c940b3be34f82c17870c083140b52ccd793a0db6e24ee001a8109",
+      "size": 376
+    },
+    {
+      "path": "esen/lex.esen.bin",
+      "sha256": "e2610211d3b9577d012638fe7e7e74ed7b4b708ce96b9e792e67c282a6492daa",
+      "size": 4636248
+    },
+    {
+      "path": "esen/model.esen.bin",
+      "sha256": "4aed7734152ae0045d1a69ae49c86cfda18f53c61f90e95e1d1de1c7c7c3b033",
+      "size": 31561787
+    },
+    {
+      "path": "esen/vocab.esen.spm",
+      "sha256": "5ae254fa9b15aa182e70fd2a6186b1333c63a29a48043a9224c6aa4fcac058ad",
+      "size": 816054
+    },
+    {
+      "path": "fren/config.yml",
+      "sha256": "1cd06399062bc2e3754c71608b32f292b1f2e669c5fb63b09b98a49aae643c18",
+      "size": 376
+    },
+    {
+      "path": "fren/lex.fren.bin",
+      "sha256": "87c6752ea908f5f0347c10ac0cf7d80d9c2f4f20c81c90168f3e8230b56d4440",
+      "size": 4824120
+    },
+    {
+      "path": "fren/model.fren.bin",
+      "sha256": "15f997bc0d13808b0b0fbd0786e684a3c8a52adcd8071844b76123fdacbf2b90",
+      "size": 31561787
+    },
+    {
+      "path": "fren/vocab.fren.spm",
+      "sha256": "783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a",
+      "size": 814404
+    }
+  ],
+  "mount": "/models",
+  "schema_version": "1.0"
+}

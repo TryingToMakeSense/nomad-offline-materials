@@ -1,0 +1,4 @@
+PLACEHOLDER CONTENT
+
+This folder exists so the capability can start. It contains no real content.
+Replace or delete it once real content is added.

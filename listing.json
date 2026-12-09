@@ -1,0 +1,879 @@
+{
+  "files": [
+    {
+      "path": "collections/collections.json",
+      "size": 1118,
+      "sha256": "9e7a23a96a2d91af4e4d0131b23fd769fe2c40b1b7dc50ebfae7e398aad71769"
+    },
+    {
+      "path": "collections/sample-materials/README.txt",
+      "size": 163,
+      "sha256": "0cce0010912ca927cf21a85a857c11f33dc248401e1f1f4886689ea37d392265"
+    },
+    {
+      "path": "collections/sample-materials/book.epub",
+      "size": 1611,
+      "sha256": "39e733e6682fff20bf5327e6f2732d7218f21c006fbd90eced601c62396486ed"
+    },
+    {
+      "path": "collections/sample-materials/clip.mp4",
+      "size": 128126,
+      "sha256": "d95927de8d93f5f126e6c06f274283b75878916f1f025d86bd6efe0b6c3cd5b4"
+    },
+    {
+      "path": "collections/sample-materials/guide.pdf",
+      "size": 659,
+      "sha256": "137c541db2dddb9f1410152bbd45e71eceffdf0f1f3261fc001ab2c57e743869"
+    },
+    {
+      "path": "collections/sample-materials/pixel.png",
+      "size": 68,
+      "sha256": "0d990189f5f442fd3a59ab47dc49bb8e224b2fe7eaf7ee66773a36e8d2b1cea3"
+    },
+    {
+      "path": "content/books/.content-manifest.json",
+      "size": 448,
+      "sha256": "818150d88d1633b75dcded62b67b898e733cb0755a06120604c30ec0a008e2bb"
+    },
+    {
+      "path": "content/books/Project NOMAD/The Offline Book (1)/The Offline Book - Project NOMAD.epub",
+      "size": 1611,
+      "sha256": "39e733e6682fff20bf5327e6f2732d7218f21c006fbd90eced601c62396486ed"
+    },
+    {
+      "path": "content/books/metadata.db",
+      "size": 409600,
+      "sha256": "0b351ffe2dca710971e58ac0b7943f4983be35f676c23acd124e77bb04c2557a"
+    },
+    {
+      "path": "content/kolibri-gen2/.content-manifest.json",
+      "size": 8857,
+      "sha256": "a80c00ee9255f152b3fd62f36cf7fefeb1e4f823b7405dbba1cd68b745d72e77"
+    },
+    {
+      "path": "content/kolibri-gen2/.data_version",
+      "size": 6,
+      "sha256": "c745edbf824d0ae5e0928194651d6ff7f967dbc89e5a5da6e287e97503e39c94"
+    },
+    {
+      "path": "content/kolibri-gen2/CHANNELS.txt",
+      "size": 268,
+      "sha256": "ab1e3c70c8c9ef496ffdae58aa5e3ba5468d76957e8269c176f4b27e7cab92d5"
+    },
+    {
+      "path": "content/kolibri-gen2/content/databases/5d53b37cc90e50128a40e293d9fadb27.sqlite3",
+      "size": 229376,
+      "sha256": "320d8ca8aaafe2d1b22bc05ab8411f9a0fc892ea528989d9a0ad70a8a97a22d4"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/0/5/05f2c530bbb625d9ee853502422ac12a.pdf",
+      "size": 27138,
+      "sha256": "cb7d4f688e4b1ea134bdbbe02da0b605331682d2e0d57047814daede922b6b2e"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/0/7/0732817fc63f3f2db984b05889d94345.pdf",
+      "size": 60422,
+      "sha256": "d884d9cbbb6f685f0618362b2255d628ef7fd7b45947715363bd8a69ea038e45"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/0/a/0a3b7302a49b88b2a8fae89189c4bbfb.pdf",
+      "size": 40085,
+      "sha256": "5b0b9445a2e190feb262ad83a9774534e4741d88a3334c3cb88d60d674e759c9"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/1/3/138d4b96981295b1a3c786ce56ace28c.pdf",
+      "size": 40822,
+      "sha256": "af491789cfa5f09ca9a01327ea3fda8278e5182b80c3ca1d6608c755599a6328"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/1/d/1d387dcb25567b75345e6f3b667cb5d1.pdf",
+      "size": 37699,
+      "sha256": "9311bf7fc24a9369720aa1abfb905a3d540c2cab2055015689e8e80cea2484c0"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/2/0/205cac8fe8ef7f0fb281308ac17fd5ae.pdf",
+      "size": 47384,
+      "sha256": "ad4605d6066b4ab0b95f9979cccbe984d9a77446f15013be6d0d8eca0ff515d4"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/2/d/2dbf27f2a3aabdfe62e080baaad59ab2.pdf",
+      "size": 42831,
+      "sha256": "c26bae0f5c980cb484e602a5c4aaab7787eaeb51ab7a590fc13060916d95b883"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/3/3/334465ce2fe8392481ca82c6926bbd22.pdf",
+      "size": 36430,
+      "sha256": "53906fb38761a9ddd650a3c7bbe25e91ed27547339e1662bea1aa7240bf191fa"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/3/e/3e7e5ef43474aab0b11fc9f768957890.pdf",
+      "size": 59343,
+      "sha256": "1e28608605dbe25b953ecd2d23c22778359139b0b15bffd179e3bec897c9958d"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/4/2/426be0b33e948e8e29af7d889eac7de8.pdf",
+      "size": 37942,
+      "sha256": "aafeca5f9d4707b27574f34804a3c6153e1c6a9615f5633a76b4e7c8d4361432"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/4/a/4a928f7eecb8f28883e3d959740edc7b.pdf",
+      "size": 37047,
+      "sha256": "d65d56c67f35ed65ace8d8f98a4556d504536626d4245724698b77d34b0d78b7"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/5/7/57cdb3cd476caf57143a7591802b6c34.pdf",
+      "size": 46961,
+      "sha256": "7d831bf864480f605b80d47e0777770689bbbf308b564438f1c78f591396ef43"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/5/9/595f3911bc11ac6c3cddc0898ce49712.pdf",
+      "size": 59780,
+      "sha256": "4ec9dd180c4ea6081c518bdbbd0d8bcab228312f5c9db9a0c746d31e0536a260"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/5/f/5fe8e1238aee4850cc47976420fcbeb7.pdf",
+      "size": 35836,
+      "sha256": "db8640a0272bb1694d10b1dbcb80ede2ef89841a7fe291a494b7f01c7ca4a0a5"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/6/0/60e68ca41dc75a7036813cc490d3d173.pdf",
+      "size": 186819,
+      "sha256": "874b13952c5fb6e9e4a902fb994261a1dbcfdb73e4efd1701e7566e7df8c45dc"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/6/4/64b41ca27d2dc0283acc6060fb6d2856.pdf",
+      "size": 41735,
+      "sha256": "400f8684363156fa8abbbb1b13f3ebea099e61cfd09e1b6cbf6bdff3fcd24f69"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/6/c/6c7394047eee1cb7212fe5480f38486a.pdf",
+      "size": 74455,
+      "sha256": "36f470f137189f7c6c73260acd77e9672e874ab1b37e6080adb5d80d5bdba0ea"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/6/e/6e11c78f0832c61b6b7e10492e569e23.pdf",
+      "size": 47169,
+      "sha256": "e99d7ba214a2c7aee6388dcf1e956c73d4423bef2aaec9b4d9c566e973eb9a51"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/7/2/725ee58a0f37d33e980b37b553b65d02.pdf",
+      "size": 39279,
+      "sha256": "49bcb68e87699b5936e33554763a97f79267064bf1b53249b196f22280c95368"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/8/4/844e46a684101d905ecfec74f77737d0.pdf",
+      "size": 36034,
+      "sha256": "397cd3cfa27606f6053ab832d492e90b8d828459fe19adf4d5297a8fd3be4018"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/9/3/937aea140ac95717352a8694373c721c.pdf",
+      "size": 39970,
+      "sha256": "da60f52ce2639d0385a6d81d3f2cd109a2e91923aee056290393432abb81f1e1"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/9/5/9594044ac219579af784135525d3eed5.pdf",
+      "size": 35741,
+      "sha256": "a8080b9ae988822cff21dc46aa0bc06593db36e7e55ac10d260f3e4489e8aadc"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/a/6/a68cf3619eb4b4eba170a95c1e968e51.pdf",
+      "size": 46136,
+      "sha256": "8c8aa65ffb72a74003e9c216b50c0133e64f8360eeeb3fcaca2589788f8766ca"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/a/f/af963cdf70be8d20cd5fa256c39e45b8.pdf",
+      "size": 39096,
+      "sha256": "f9db3dc94ffed17505a1566d0fb8be4f5c4174d98f3dd6a2120909d45b51ae27"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/b/2/b2e37a1669d20d3d13f3417ba87ca0cb.pdf",
+      "size": 35331,
+      "sha256": "3f3465d3574c184957d4f8521757a1fb221d403d81501654910a3c50a5682775"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/b/e/bec4f71b4a8f943886e2d27fafec9077.pdf",
+      "size": 37205,
+      "sha256": "7f0805dfd8669c5b965582873efc4bcc6582e8939cbec9a7e978b18d89853ab9"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/c/5/c5cd5efede5d29c90ab0085feff341f7.pdf",
+      "size": 36902,
+      "sha256": "fd3a7d91b8d45706a86991a8b1c5573080259a52f84e63141ed21576875ccd7a"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/c/d/cde2ce73ee0f115c944f6feab9f5addf.pdf",
+      "size": 35436,
+      "sha256": "46d682f1411138fc407941a7185b93e1dab3106cbeac3292661f7bf5e3ec7394"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/d/5/d5dce4de591f2b6663f5f94670411ba7.pdf",
+      "size": 42958,
+      "sha256": "a37d78449d0b3701f0f642f4996330d9eb2aaa9174df621a4d567a38a35ee05b"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/d/6/d6dea516766c10f8de0c4d17018a2088.pdf",
+      "size": 39213,
+      "sha256": "39df763cbe8d3bd8da26140d1b669278e1a29ee31a7e5026ca36748a94b1dddd"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/d/8/d8b25d576d6330133657c8ee9b932ddd.pdf",
+      "size": 26027,
+      "sha256": "f663164a7ae6ae953c9ea17f92c54ff2fc39924ec66699574f6a464846f15d48"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/d/e/de35ee15d0cfc2f53cb507a52e6a76f7.pdf",
+      "size": 71406,
+      "sha256": "476c6ce53d2e10f38f88cbb90c4c0a3db1ee1056edce849bdd2d6f77bed58130"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/e/7/e780f213c3ac103adeda869f21d109c5.pdf",
+      "size": 52134,
+      "sha256": "f16512fb910d880ff0087dc9c85e34bea146fa70573425ace75db782bbe8828c"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/e/8/e84ff10f547f5771ab8b81513184cfb2.pdf",
+      "size": 46679,
+      "sha256": "9feabe321f7dd7d287e584516286ceae9e07ac5c6882968b9dd3cdb5eac31efc"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/e/f/ef3ada1c6734d8f3c4127fa1df7b60a8.pdf",
+      "size": 31935,
+      "sha256": "37cc70ab05e9402c77f8e5faafa1c23ecc9bb259c9322111053cc37843bc234c"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/f/5/f585ae2283cbba3b9f1894f7719c8bfe.pdf",
+      "size": 52940,
+      "sha256": "b05897afcbb3f29e532b5a7799f419ee3fe88f588833c67bfc39c69ac23434ee"
+    },
+    {
+      "path": "content/kolibri-gen2/content/storage/f/9/f9bb3dbb55f85bf410320a5b511194a8.pdf",
+      "size": 35965,
+      "sha256": "ee3266dfc905c0a03909662091139d1d2ed40e949d59d867df00d559d7cdbe11"
+    },
+    {
+      "path": "content/kolibri-gen2/db.sqlite3",
+      "size": 1269760,
+      "sha256": "f5f5ef6c844cc578907c0079d5b2f0f4547d7e7c3b2d5e12e4f68c3cf6777739"
+    },
+    {
+      "path": "content/kolibri-gen2/job_storage.sqlite3",
+      "size": 65536,
+      "sha256": "82893f150cd93ceaf9c4df76d940e08e1284023d64bbf58fde73b6009106a233"
+    },
+    {
+      "path": "content/kolibri-gen2/networklocation.sqlite3",
+      "size": 45056,
+      "sha256": "36e90a9977a4ab965583be05fc38641e21fd60203297db6c2d1aaeba689c762f"
+    },
+    {
+      "path": "content/kolibri-gen2/notifications.sqlite3",
+      "size": 45056,
+      "sha256": "1a11ce88e65fef6d2d51b67039b4414322536fca027aabf1006325b3ab99c625"
+    },
+    {
+      "path": "content/kolibri-gen2/options.ini",
+      "size": 9630,
+      "sha256": "45613631ae2d8a94bbe92625cd16b338079a3198bce25b8520f308ba688c5bf9"
+    },
+    {
+      "path": "content/kolibri-gen2/plugins.json",
+      "size": 1377,
+      "sha256": "f1ec0b72910542d326066c24abe295affdcaa416470c902639ed03455890b044"
+    },
+    {
+      "path": "content/kolibri-gen2/sessions.sqlite3",
+      "size": 45056,
+      "sha256": "ea343c3546d52e63c1e05022e64eede649123072a6a2c3fa1ad46d52b71b86ff"
+    },
+    {
+      "path": "content/kolibri-gen2/syncqueue.sqlite3",
+      "size": 45056,
+      "sha256": "7c1d85186beaf8927d4863969cc5f34e2f955e7b36ccc527328e428156efc8bf"
+    },
+    {
+      "path": "content/media/.content-manifest.json",
+      "size": 263,
+      "sha256": "f036201336ec477ec37646ff00a1bed734097d73020381013169cebb54f2113d"
+    },
+    {
+      "path": "content/media/Sample (2026)/Sample (2026).mp4",
+      "size": 128126,
+      "sha256": "d95927de8d93f5f126e6c06f274283b75878916f1f025d86bd6efe0b6c3cd5b4"
+    },
+    {
+      "path": "content/nomad-placeholder.zim",
+      "size": 35279,
+      "sha256": "5ed1bbdaed4a6c9c1e87e4c4dfa9b455e78d4316e886069c6f7cca6089dbe8f9"
+    },
+    {
+      "path": "content/notes/PLACEHOLDER.txt",
+      "size": 147,
+      "sha256": "1686076159a51059e4f257f790c7cf0a66764f861647f4845cfbb2b26e1159de"
+    },
+    {
+      "path": "content/ollama/models/.content-manifest.json",
+      "size": 1557,
+      "sha256": "6ccb3062084d013221f670497fb689ae9766816cf93b6a93f3e9f329258693ab"
+    },
+    {
+      "path": "content/ollama/models/blobs/sha256-58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "content/ollama/models/blobs/sha256-b0f58c4c1a3ca56f34a7673b353d7d09b773a1abce00451a58d5ebd2541331cf",
+      "size": 561,
+      "sha256": "b0f58c4c1a3ca56f34a7673b353d7d09b773a1abce00451a58d5ebd2541331cf"
+    },
+    {
+      "path": "content/ollama/models/blobs/sha256-d502d55c1d609104ae6127aee92eb940e51e15c56dfb26dbd067e2771ee746f1",
+      "size": 675,
+      "sha256": "d502d55c1d609104ae6127aee92eb940e51e15c56dfb26dbd067e2771ee746f1"
+    },
+    {
+      "path": "content/ollama/models/blobs/sha256-f02dd72bb2423204352eabc5637b44d79d17f109fdb510a7c51455892aa2d216",
+      "size": 59,
+      "sha256": "f02dd72bb2423204352eabc5637b44d79d17f109fdb510a7c51455892aa2d216"
+    },
+    {
+      "path": "content/ollama/models/blobs/sha256-fbacade46b4da804e0398c339c64b944d4b954452adf77cf050b49420116129e",
+      "size": 68,
+      "sha256": "fbacade46b4da804e0398c339c64b944d4b954452adf77cf050b49420116129e"
+    },
+    {
+      "path": "content/ollama/models/manifests/registry.ollama.ai/library/smollm2/135m",
+      "size": 1124,
+      "sha256": "9077fe9d2ae1a4a41a868836b56b8163731a8fe16621397028c2c76f838c6907"
+    },
+    {
+      "path": "content/translate/models/.content-manifest.json",
+      "size": 3782,
+      "sha256": "c87f60a033cfd0fe6e6c31aa86aaa6860fa9afe6f2475d5935046967c0237188"
+    },
+    {
+      "path": "content/translate/models/deen/config.yml",
+      "size": 376,
+      "sha256": "5549bfff64a96fa28e964e48c8f0a75333afb6813f2307ab49e8b6ae634e6fd9"
+    },
+    {
+      "path": "content/translate/models/deen/lex.deen.bin",
+      "size": 4945796,
+      "sha256": "113b98460468360cca68c042e1cddf49c4e1931cbb975ed04349c9a3bd607010"
+    },
+    {
+      "path": "content/translate/models/deen/model.deen.bin",
+      "size": 31561787,
+      "sha256": "3e6f7c2c2425d10824797270b382bee718ff34af2cab9308841c82ca46dc6f20"
+    },
+    {
+      "path": "content/translate/models/deen/vocab.deen.spm",
+      "size": 810073,
+      "sha256": "69f730becafa48e3bb2c244eab66456877c08959a02f2bd5519b5a3088b62f9c"
+    },
+    {
+      "path": "content/translate/models/ende/config.yml",
+      "size": 376,
+      "sha256": "07bf3da7c908b0ffacd58d2706510965c1c2bf1ccd4c2e19b6b391367dbd11c0"
+    },
+    {
+      "path": "content/translate/models/ende/lex.ende.bin",
+      "size": 4347672,
+      "sha256": "7ed39f1cffbd68a27ddf05bbfe068de2060f1d7e69f1a20e27ae923551dd7393"
+    },
+    {
+      "path": "content/translate/models/ende/model.ende.bin",
+      "size": 31561787,
+      "sha256": "8df29d9494d19f47fd5d97c6a73474c6f657e9f81c1a607c431d02befdf3810f"
+    },
+    {
+      "path": "content/translate/models/ende/vocab.ende.spm",
+      "size": 810073,
+      "sha256": "69f730becafa48e3bb2c244eab66456877c08959a02f2bd5519b5a3088b62f9c"
+    },
+    {
+      "path": "content/translate/models/enes/config.yml",
+      "size": 376,
+      "sha256": "aa4dde5f74b8561b2cbaef851603cc55cf53f93bf80984ca9e1f38253fb3b72b"
+    },
+    {
+      "path": "content/translate/models/enes/lex.enes.bin",
+      "size": 4198436,
+      "sha256": "7d51237c0a07027dcd61643cfbbb0f8c48597d19907ef53d2cae9d6bec2cf25c"
+    },
+    {
+      "path": "content/translate/models/enes/model.enes.bin",
+      "size": 31561787,
+      "sha256": "3b1c399511c01c84c36fae5c0524df44096288efdc8236e182b5c97d7ad2244c"
+    },
+    {
+      "path": "content/translate/models/enes/vocab.enes.spm",
+      "size": 816054,
+      "sha256": "5ae254fa9b15aa182e70fd2a6186b1333c63a29a48043a9224c6aa4fcac058ad"
+    },
+    {
+      "path": "content/translate/models/enfr/config.yml",
+      "size": 376,
+      "sha256": "a7078e9514d28425f8dcbe129ff3e60842d04cae082163a6d313ead32c463a67"
+    },
+    {
+      "path": "content/translate/models/enfr/lex.enfr.bin",
+      "size": 4372936,
+      "sha256": "2585ed98d3af0bc949865aedeb390493d591f56870814376e73e4144c41ed059"
+    },
+    {
+      "path": "content/translate/models/enfr/model.enfr.bin",
+      "size": 31561787,
+      "sha256": "6322e296d4fecfe395a8d5723da4ec37ecbe6d7613bb1dfcf4b28e2a47498b68"
+    },
+    {
+      "path": "content/translate/models/enfr/vocab.enfr.spm",
+      "size": 814404,
+      "sha256": "783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a"
+    },
+    {
+      "path": "content/translate/models/esen/config.yml",
+      "size": 376,
+      "sha256": "09663752814c940b3be34f82c17870c083140b52ccd793a0db6e24ee001a8109"
+    },
+    {
+      "path": "content/translate/models/esen/lex.esen.bin",
+      "size": 4636248,
+      "sha256": "e2610211d3b9577d012638fe7e7e74ed7b4b708ce96b9e792e67c282a6492daa"
+    },
+    {
+      "path": "content/translate/models/esen/model.esen.bin",
+      "size": 31561787,
+      "sha256": "4aed7734152ae0045d1a69ae49c86cfda18f53c61f90e95e1d1de1c7c7c3b033"
+    },
+    {
+      "path": "content/translate/models/esen/vocab.esen.spm",
+      "size": 816054,
+      "sha256": "5ae254fa9b15aa182e70fd2a6186b1333c63a29a48043a9224c6aa4fcac058ad"
+    },
+    {
+      "path": "content/translate/models/fren/config.yml",
+      "size": 376,
+      "sha256": "1cd06399062bc2e3754c71608b32f292b1f2e669c5fb63b09b98a49aae643c18"
+    },
+    {
+      "path": "content/translate/models/fren/lex.fren.bin",
+      "size": 4824120,
+      "sha256": "87c6752ea908f5f0347c10ac0cf7d80d9c2f4f20c81c90168f3e8230b56d4440"
+    },
+    {
+      "path": "content/translate/models/fren/model.fren.bin",
+      "size": 31561787,
+      "sha256": "15f997bc0d13808b0b0fbd0786e684a3c8a52adcd8071844b76123fdacbf2b90"
+    },
+    {
+      "path": "content/translate/models/fren/vocab.fren.spm",
+      "size": 814404,
+      "sha256": "783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a"
+    },
+    {
+      "path": "content/zim/.content-manifest.json",
+      "size": 262,
+      "sha256": "ed6ea5be7f68f2e7cfff09d746a4ce3c88245122129cf1478238ea83d63d24b1"
+    },
+    {
+      "path": "content/zim/wikipedia_en_100_mini_2026-01.zim",
+      "size": 4537782,
+      "sha256": "2811724b72fd34a0728c28b7456d3d6866579019fbbe7ffe28528f3450c252db"
+    },
+    {
+      "path": "packages/dependencies/adduser_3.153ubuntu1_all.deb",
+      "size": 194420,
+      "sha256": "78de3c5c3ec5657bcbdc10c2b2bcd9cedd78e6814182566f1522af422b26d3ce"
+    },
+    {
+      "path": "packages/dependencies/containerd.io_2.4.2-4~ubuntu.26.04~resolute_amd64.deb",
+      "size": 23267508,
+      "sha256": "47921d44c78dcaa8c490025b1602655eed448a3ce3f8df104aeb1ec6025db96c"
+    },
+    {
+      "path": "packages/dependencies/dirmngr_2.4.8-4ubuntu3.1_amd64.deb",
+      "size": 326986,
+      "sha256": "0c21d2572880614763ce3dd23a2d6a96e25fc71ca038e2cdc0844cb017af0e17"
+    },
+    {
+      "path": "packages/dependencies/docker-buildx-plugin_0.39.0-1~ubuntu.26.04~resolute_amd64.deb",
+      "size": 18007700,
+      "sha256": "128800152f3ff928ff440d005db6a677c4396264052578d8dbff47e64f301c7e"
+    },
+    {
+      "path": "packages/dependencies/docker-ce-cli_5%3a29.9.3-1~ubuntu.26.04~resolute_amd64.deb",
+      "size": 17580432,
+      "sha256": "c55325b1d74824566c0d6ecaed509391bcc4093da0925e9c58b12dcd61f621fe"
+    },
+    {
+      "path": "packages/dependencies/docker-ce_5%3a29.9.3-1~ubuntu.26.04~resolute_amd64.deb",
+      "size": 24581704,
+      "sha256": "4928de22a68d63472b06fa01a4cae38b9deeb80959042a8cc9db7f3351fa2e43"
+    },
+    {
+      "path": "packages/dependencies/docker-compose-plugin_5.7.1-1~ubuntu.26.04~resolute_amd64.deb",
+      "size": 8483996,
+      "sha256": "8765e68ab1f3c907a14b90b71256b05d684cf36bf697eff2b239f700a7521463"
+    },
+    {
+      "path": "packages/dependencies/git-man_1%3a2.53.0-1ubuntu1.1_all.deb",
+      "size": 1197068,
+      "sha256": "eb1cee09de463a9fbc6ec6fb4e418c7a1d20c222ede95cc66667b1aef31255eb"
+    },
+    {
+      "path": "packages/dependencies/git_1%3a2.53.0-1ubuntu1.1_amd64.deb",
+      "size": 4223290,
+      "sha256": "5d3bbbb8e5bee7ddeb1d023b9a9d2063633e30c3ec404fd1d75136d9c6e48603"
+    },
+    {
+      "path": "packages/dependencies/gnupg_2.4.8-4ubuntu3.1_all.deb",
+      "size": 310662,
+      "sha256": "f8e4e754a843b1334e90092aac4c24433836d0756c996f37822d33905f2596e5"
+    },
+    {
+      "path": "packages/dependencies/golang-github-containers-common_0.66.0+ds2-3_all.deb",
+      "size": 46378,
+      "sha256": "88ca25147d181b88b062e9344255ee9c2f800e3dc7e3d9c952909d93d07caaf8"
+    },
+    {
+      "path": "packages/dependencies/golang-github-containers-image_5.38.0+ds2-2_all.deb",
+      "size": 34714,
+      "sha256": "f46e9b45ce54f6f98223fb3ff2803595ccb70e1e1fdaf3015b835dd281017bb9"
+    },
+    {
+      "path": "packages/dependencies/gpg-agent_2.4.8-4ubuntu3.1_amd64.deb",
+      "size": 235744,
+      "sha256": "35170497c2191fa8f4d9e25f867057d93d8f59a6529b0dee96788d0c02866db6"
+    },
+    {
+      "path": "packages/dependencies/gpg_2.4.8-4ubuntu3.1_amd64.deb",
+      "size": 636848,
+      "sha256": "fb8da4f691b6e2139fa5cdf7f54d000ef1b7b27753efb2dbdc5a9546057a62c6"
+    },
+    {
+      "path": "packages/dependencies/gpgconf_2.4.8-4ubuntu3.1_amd64.deb",
+      "size": 106310,
+      "sha256": "3747890fd79d7c64ee7e3496e54742dd482cff01574d885b84adb645c7ade7af"
+    },
+    {
+      "path": "packages/dependencies/gpgsm_2.4.8-4ubuntu3.1_amd64.deb",
+      "size": 238830,
+      "sha256": "e36eedde45b1174a591f55ce94beef99dfb89d58308b96e1354a1e4588820225"
+    },
+    {
+      "path": "packages/dependencies/iptables_1.8.11-2ubuntu3_amd64.deb",
+      "size": 381074,
+      "sha256": "187b16f9375f53ce6a1618a29de52bb177b620589ada29e4a3e25de5d594e66f"
+    },
+    {
+      "path": "packages/dependencies/libassuan9_3.0.2-2build1_amd64.deb",
+      "size": 41328,
+      "sha256": "5ff0d3cfbca10a8f0e0e47b7d8adeb01645d0542caf02775e820e1c983a47058"
+    },
+    {
+      "path": "packages/dependencies/libbrotli1_1.2.0-3ubuntu0.1_amd64.deb",
+      "size": 343132,
+      "sha256": "bedeef1cf3268f90338c411cdb0a45b224d0660fd2240f310f380316c8244606"
+    },
+    {
+      "path": "packages/dependencies/libcurl3t64-gnutls_8.18.0-1ubuntu2.8_amd64.deb",
+      "size": 421066,
+      "sha256": "8db913e1fa5a694ca6ba7b828bd18c5204e6853ac07fe7ed9c6e1f94e3444d8e"
+    },
+    {
+      "path": "packages/dependencies/libedit2_3.1-20251016-1_amd64.deb",
+      "size": 96920,
+      "sha256": "22338fcbcaae99f67ca7b2e20d1730bc29d3c02bcd2414e457f99be96442ee29"
+    },
+    {
+      "path": "packages/dependencies/liberror-perl_0.17030-1_all.deb",
+      "size": 23518,
+      "sha256": "cb85c869fe056e9e466efcfa3403408b0a87db1da1cafa585140a9be59fe58a1"
+    },
+    {
+      "path": "packages/dependencies/libexpat1_2.7.4-1ubuntu0.2_amd64.deb",
+      "size": 98836,
+      "sha256": "0063e68d742facfd3c46d7d7df9eb0d85f13e0fc294908a4f138d45557607837"
+    },
+    {
+      "path": "packages/dependencies/libffi8_3.5.2-4_amd64.deb",
+      "size": 26348,
+      "sha256": "4a7423124bbd459c0aa38b7389ec7802fa6899654767a95fc27de70967fedd48"
+    },
+    {
+      "path": "packages/dependencies/libgdbm-compat4t64_1.26-1build1_amd64.deb",
+      "size": 6796,
+      "sha256": "e9ef750cc8ba426dee52f56aba0150e7e463b2658173bed8c4ca2927eec1c447"
+    },
+    {
+      "path": "packages/dependencies/libgdbm6t64_1.26-1build1_amd64.deb",
+      "size": 36470,
+      "sha256": "0752eddff4c494d682f433cac2f1d25196f0a405eb8c6b0b10ec46432f6fec71"
+    },
+    {
+      "path": "packages/dependencies/libgnutls30t64_3.8.12-2ubuntu1.1_amd64.deb",
+      "size": 1028572,
+      "sha256": "b08d4e2842cd53dbe1565a46bd11d6f7ecb36bc08b236802ae4da744cae9f691"
+    },
+    {
+      "path": "packages/dependencies/libgpgme45_2.0.1-2build1_amd64.deb",
+      "size": 139814,
+      "sha256": "b95f81d26bd4922510eb58a08f9c0bf143781cb23a907ce9ede7a3b1c6024be6"
+    },
+    {
+      "path": "packages/dependencies/libgssapi-krb5-2_1.22.1-2ubuntu4.1_amd64.deb",
+      "size": 146908,
+      "sha256": "d156dd940bff6dec8b6880cd0da4d515398d03d7b2e8b3163a935e701f80aa27"
+    },
+    {
+      "path": "packages/dependencies/libhogweed6t64_3.10.2-1_amd64.deb",
+      "size": 200902,
+      "sha256": "1c8c808ab24ff3018ac886e3f311edee0f2d4d97d12d3908be52343e89807046"
+    },
+    {
+      "path": "packages/dependencies/libidn2-0_2.3.8-4build1_amd64.deb",
+      "size": 67564,
+      "sha256": "92bdac0f443a648859d06dee3defb9c96864fd76df6cfe617ca70bb261344767"
+    },
+    {
+      "path": "packages/dependencies/libip4tc2_1.8.11-2ubuntu3_amd64.deb",
+      "size": 24182,
+      "sha256": "be25148d60125f6866dfa7940f3f1371fff4b0e8a1a9500780ad50cb8aaa0895"
+    },
+    {
+      "path": "packages/dependencies/libip6tc2_1.8.11-2ubuntu3_amd64.deb",
+      "size": 24446,
+      "sha256": "3d9fdb3171f1167ab3f5182de11db63bcd27aae71838618f3d46806b3134428e"
+    },
+    {
+      "path": "packages/dependencies/libjansson4_2.14-2build4_amd64.deb",
+      "size": 33250,
+      "sha256": "1dc986ac3cf112384919d1a339a952e8a86bede9890a4489c016fdc266a036ca"
+    },
+    {
+      "path": "packages/dependencies/libk5crypto3_1.22.1-2ubuntu4.1_amd64.deb",
+      "size": 81998,
+      "sha256": "8e99ef104a6bf49bea708747fdf4c28eb4fcebd6dba9e55ecfa919211eb5ab75"
+    },
+    {
+      "path": "packages/dependencies/libkeyutils1_1.6.3-6ubuntu3_amd64.deb",
+      "size": 10634,
+      "sha256": "ea7d3cc642ffe2459c35a85c894f80e92499b9eba13bdcb225e0aa751c0970be"
+    },
+    {
+      "path": "packages/dependencies/libkrb5-3_1.22.1-2ubuntu4.1_amd64.deb",
+      "size": 360714,
+      "sha256": "54612a2019863c44d80218f40d40670c3684108f4b2a760aae644ab68457e239"
+    },
+    {
+      "path": "packages/dependencies/libkrb5support0_1.22.1-2ubuntu4.1_amd64.deb",
+      "size": 33546,
+      "sha256": "127d735efece139dfb7109ac3709da7eb8923bef090c20a10dbaf4c4fa45001d"
+    },
+    {
+      "path": "packages/dependencies/libksba8_1.6.7-2build1_amd64.deb",
+      "size": 124944,
+      "sha256": "50c755317b3848155b6e4a88a09706b91f55426a474b932e4ee57077dbf39d22"
+    },
+    {
+      "path": "packages/dependencies/libldap-common_2.6.10+dfsg-1ubuntu5_all.deb",
+      "size": 36036,
+      "sha256": "919b209f5040c1dca1d9c3912521e4bc476028c2e16905ab09347004a599a722"
+    },
+    {
+      "path": "packages/dependencies/libldap2_2.6.10+dfsg-1ubuntu5_amd64.deb",
+      "size": 204284,
+      "sha256": "8d3a361e8655a0ff4a390243059949fa6f22d42d0e266f58b57c124eb21d2993"
+    },
+    {
+      "path": "packages/dependencies/libmnl0_1.0.5-3build1_amd64.deb",
+      "size": 12560,
+      "sha256": "ab5e2781b0e2a2155cf154c658a2e6cf419d95a28c3121aefb159df6453102e5"
+    },
+    {
+      "path": "packages/dependencies/libnetfilter-conntrack3_1.1.1-1_amd64.deb",
+      "size": 47520,
+      "sha256": "facfd45a7cf6bab8ef30adbe693d6486f22e5253263f9d53b4e70b53f768970e"
+    },
+    {
+      "path": "packages/dependencies/libnettle8t64_3.10.2-1_amd64.deb",
+      "size": 185378,
+      "sha256": "83a2a924c11759a2ed6e6f98f456d28e1b026974ce9e6e7ef12c9ac43b2d543e"
+    },
+    {
+      "path": "packages/dependencies/libnfnetlink0_1.0.2-3build1_amd64.deb",
+      "size": 15078,
+      "sha256": "e76b638fef2c1ebf78260972a52c4716df5752b29a952aeddc0c091a74f179c2"
+    },
+    {
+      "path": "packages/dependencies/libnftables1_1.1.6-1_amd64.deb",
+      "size": 390468,
+      "sha256": "0e5abb5719052d9f12aadf91a3f3d5192a2e85d035ee81d07c3055a0f79d8b8f"
+    },
+    {
+      "path": "packages/dependencies/libnftnl11_1.3.1-1_amd64.deb",
+      "size": 72288,
+      "sha256": "a2f4d4a4ce3fac7e473c8de60a3d8948a58e9850cd8e2ced17263aa73dda7199"
+    },
+    {
+      "path": "packages/dependencies/libnghttp2-14_1.68.0-2ubuntu0.2_amd64.deb",
+      "size": 71038,
+      "sha256": "9c92ca4435998b7981cf81f957177b71079563b022c282a4b8b7829113a5d08e"
+    },
+    {
+      "path": "packages/dependencies/libnpth0t64_1.8-3build1_amd64.deb",
+      "size": 9302,
+      "sha256": "25d85e79218e7002666f75f793c180c377847a802cc6b3278575d151629dc825"
+    },
+    {
+      "path": "packages/dependencies/libp11-kit0_0.26.2-2_amd64.deb",
+      "size": 312508,
+      "sha256": "e70d3422e24b267293215134458f340944bf10e92b27147594c69a7dd2823089"
+    },
+    {
+      "path": "packages/dependencies/libperl5.40_5.40.1-7ubuntu0.4_amd64.deb",
+      "size": 4888356,
+      "sha256": "90f8eaff943d093fd62036d60aa3d57d6a8bf9836d620e675b0a71be80124d86"
+    },
+    {
+      "path": "packages/dependencies/libpsl5t64_0.21.2-1.1build2_amd64.deb",
+      "size": 59510,
+      "sha256": "1ae62705714f660ecdfd70273fce5b226b6cb7b9fe53776531799093edc99774"
+    },
+    {
+      "path": "packages/dependencies/libreadline8t64_8.3-4_amd64.deb",
+      "size": 164290,
+      "sha256": "260b3333e9f714252593b83fb31d2571097b64d337d0d7100aae7349029821fc"
+    },
+    {
+      "path": "packages/dependencies/librtmp1_2.4+20151223.gitfa8646d.1-3_amd64.deb",
+      "size": 58970,
+      "sha256": "77cbd0ddf7e7487079ec300ff7751322de5e7d67f0f46749591b78ff1442cbe8"
+    },
+    {
+      "path": "packages/dependencies/libsasl2-2_2.1.28+dfsg1-9ubuntu3_amd64.deb",
+      "size": 53984,
+      "sha256": "11b9b2ce6702d86dd3dea60e08bd15255d7fd9545431a9e555eec47770404de0"
+    },
+    {
+      "path": "packages/dependencies/libsasl2-modules-db_2.1.28+dfsg1-9ubuntu3_amd64.deb",
+      "size": 21098,
+      "sha256": "1de7b83844537091315210afb466ff2cd022874db5a6a785ce06b41bd3507eb3"
+    },
+    {
+      "path": "packages/dependencies/libsqlite3-0_3.46.1-9ubuntu0.3_amd64.deb",
+      "size": 719538,
+      "sha256": "ff4b5a1e7c028a4bcc30076e4d8197aad1a910df44f4dc8dcf253e9ee9a3a367"
+    },
+    {
+      "path": "packages/dependencies/libssh2-1t64_1.11.1-1ubuntu0.26.04.4_amd64.deb",
+      "size": 138284,
+      "sha256": "bb3e334dc885d124d38cd4350f1cb4606c03ce58e9f53dc51a84c2c8d11c84e1"
+    },
+    {
+      "path": "packages/dependencies/libtasn1-6_4.21.0-2_amd64.deb",
+      "size": 45272,
+      "sha256": "59c74951324ead0ff77ab945d561feb1b21bc189b793600b8e2b7cf4d39b1ee5"
+    },
+    {
+      "path": "packages/dependencies/libunistring5_1.3-2build1_amd64.deb",
+      "size": 610496,
+      "sha256": "88c0163f1acb384abde07641b7e13fcaea36e0a3b88fc57a653779fc429fc46a"
+    },
+    {
+      "path": "packages/dependencies/libxtables12_1.8.11-2ubuntu3_amd64.deb",
+      "size": 36650,
+      "sha256": "e21126e0544e3b795633fb5b06bb7f2b9a493ebc5ab07b007db0f7f68c0a0aed"
+    },
+    {
+      "path": "packages/dependencies/netavark_1.16.1-3.1_amd64.deb",
+      "size": 4831582,
+      "sha256": "d346ba50f073d7f4dc8b9188351c9bbe03dc260193fd9cc31ae26d845cdf75f7"
+    },
+    {
+      "path": "packages/dependencies/netbase_6.5build1_all.deb",
+      "size": 13036,
+      "sha256": "f008e39aada379d64166153d5e37ccc4f18b3e334babb9e32c4da9b4396ee733"
+    },
+    {
+      "path": "packages/dependencies/nftables_1.1.6-1_amd64.deb",
+      "size": 76202,
+      "sha256": "fcdeae9ed9761550619d062f8ae87a2399c84ab87f4535bcb9ab0d3649aba59a"
+    },
+    {
+      "path": "packages/dependencies/perl-base_5.40.1-7ubuntu0.4_amd64.deb",
+      "size": 1850590,
+      "sha256": "59392eb03fbf15419340c736e2eb4cfd345e03491810711495fccc03264b1f0b"
+    },
+    {
+      "path": "packages/dependencies/perl-modules-5.40_5.40.1-7ubuntu0.4_all.deb",
+      "size": 3213040,
+      "sha256": "9f96eab53f45388c41e5d470257c1cab231ec33bf968cef65a558b5d8452aeb5"
+    },
+    {
+      "path": "packages/dependencies/perl_5.40.1-7ubuntu0.4_amd64.deb",
+      "size": 262142,
+      "sha256": "080d50944d3f9893a93c7e9c28ae403275b2385277640dbd7c67cb53adb2de12"
+    },
+    {
+      "path": "packages/dependencies/pigz_2.8-1build1_amd64.deb",
+      "size": 66850,
+      "sha256": "9571cde9f1132b2aafe63a0c06aa93342fcd6ee1bad83e681647fe7592acc0db"
+    },
+    {
+      "path": "packages/dependencies/pinentry-curses_1.3.2-3ubuntu1_amd64.deb",
+      "size": 41104,
+      "sha256": "6dd3b4bc962c55593b447e05cf1bb20deba09cf2c9acff43d4c164ea26ce138e"
+    },
+    {
+      "path": "packages/dependencies/readline-common_8.3-4_all.deb",
+      "size": 61514,
+      "sha256": "53cdc5a963bbdda938f8996496a5e78bcf484e6e41a2ef2c0f8cf566808f71f5"
+    },
+    {
+      "path": "packages/dependencies/skopeo_1.21.0~pre1-2build1_amd64.deb",
+      "size": 7700242,
+      "sha256": "eff0ae56b5e95802696e114c013a3045b67a2c9d6807aaf84d102bd601161330"
+    },
+    {
+      "path": "packages/installer/README.md",
+      "size": 158,
+      "sha256": "862717b2927cb70ff2335cf376b4340749059d41ceb58deaf1e74927fe89cf76"
+    },
+    {
+      "path": "packages/installer/compose.yaml",
+      "size": 9072,
+      "sha256": "757a3e7b6fa4f2d0517a2a6a78075f2862e44130402ae3911041d0a74c08f83d"
+    },
+    {
+      "path": "packages/installer/install.sh",
+      "size": 8327,
+      "sha256": "f0608ee546d86d879a704f6efabb0d1367c350b6366b177d4b1deeac49737b38"
+    },
+    {
+      "path": "packages/installer/load-images.sh",
+      "size": 279,
+      "sha256": "d661e22ee8eafbe7da2c5453a60f09fcf1a52f4db9dd7daeebc9c20d9819d91e"
+    },
+    {
+      "path": "packages/installer/make-mirror-certs.sh",
+      "size": 746,
+      "sha256": "bbb3c7e37bcd7238f8c7d798cd6a3a143e5dc78f9bb8573921a84c3f6260ff8a"
+    },
+    {
+      "path": "packages/installer/packaging-key.fingerprint",
+      "size": 41,
+      "sha256": "1f65f382c7151bf5ab5d998797d6b78268c28885a5bc1925d89fd3711bb125b6"
+    },
+    {
+      "path": "packages/installer/packaging-key.gpg",
+      "size": 240,
+      "sha256": "2af7a8b503d6f28a1bea60d5576ed4d10d4381843352b275726fbf6712fc20cb"
+    },
+    {
+      "path": "packages/installer/zim-mirror.js",
+      "size": 1853,
+      "sha256": "87157512f71d50ec02a96d427698ef66a3aa2dd93cf305386b33e2c74459460c"
+    }
+  ]
+}

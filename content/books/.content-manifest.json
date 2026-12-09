@@ -1,0 +1,17 @@
+{
+  "capability": "calibre",
+  "files": [
+    {
+      "path": "Project NOMAD/The Offline Book (1)/The Offline Book - Project NOMAD.epub",
+      "sha256": "39e733e6682fff20bf5327e6f2732d7218f21c006fbd90eced601c62396486ed",
+      "size": 1611
+    },
+    {
+      "path": "metadata.db",
+      "sha256": "0b351ffe2dca710971e58ac0b7943f4983be35f676c23acd124e77bb04c2557a",
+      "size": 409600
+    }
+  ],
+  "mount": "/books",
+  "schema_version": "1.0"
+}

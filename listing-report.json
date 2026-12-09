@@ -1,0 +1,10 @@
+{
+  "root": "NOMAD-GitHub-Test/repo",
+  "files": 175,
+  "bytes": 359864491,
+  "packages": 169,
+  "collections": 6,
+  "unsigned": [],
+  "over_git_limit": [],
+  "digest_mismatches": []
+}

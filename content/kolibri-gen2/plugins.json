@@ -1,0 +1,40 @@
+{
+  "DISABLED_PLUGINS": [],
+  "INSTALLED_PLUGINS": [
+    "kolibri.plugins.media_player",
+    "kolibri.plugins.bloompub_viewer",
+    "kolibri.plugins.coach",
+    "kolibri.plugins.html5_viewer",
+    "kolibri.plugins.device",
+    "kolibri.plugins.user_auth",
+    "kolibri.plugins.slideshow_viewer",
+    "kolibri.plugins.facility",
+    "kolibri.plugins.user_profile",
+    "kolibri.plugins.pdf_viewer",
+    "kolibri.plugins.learn",
+    "kolibri.plugins.perseus_viewer",
+    "kolibri.plugins.qti_viewer",
+    "kolibri.plugins.setup_wizard",
+    "kolibri.plugins.epub_viewer",
+    "kolibri.plugins.default_theme"
+  ],
+  "PLUGIN_VERSIONS": {
+    "kolibri.plugins.bloompub_viewer": "0.19.4",
+    "kolibri.plugins.coach": "0.19.4",
+    "kolibri.plugins.default_theme": "0.19.4",
+    "kolibri.plugins.device": "0.19.4",
+    "kolibri.plugins.epub_viewer": "0.19.4",
+    "kolibri.plugins.facility": "0.19.4",
+    "kolibri.plugins.html5_viewer": "0.19.4",
+    "kolibri.plugins.learn": "0.19.4",
+    "kolibri.plugins.media_player": "0.19.4",
+    "kolibri.plugins.pdf_viewer": "0.19.4",
+    "kolibri.plugins.perseus_viewer": "0.19.4",
+    "kolibri.plugins.qti_viewer": "0.19.4",
+    "kolibri.plugins.setup_wizard": "0.19.4",
+    "kolibri.plugins.slideshow_viewer": "0.19.4",
+    "kolibri.plugins.user_auth": "0.19.4",
+    "kolibri.plugins.user_profile": "0.19.4"
+  },
+  "UPDATED_PLUGINS": []
+}

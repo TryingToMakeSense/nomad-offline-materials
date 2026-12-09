@@ -1,0 +1,12 @@
+{
+  "capability": "jellyfin",
+  "files": [
+    {
+      "path": "Sample (2026)/Sample (2026).mp4",
+      "sha256": "d95927de8d93f5f126e6c06f274283b75878916f1f025d86bd6efe0b6c3cd5b4",
+      "size": 128126
+    }
+  ],
+  "mount": "/media",
+  "schema_version": "1.0"
+}
